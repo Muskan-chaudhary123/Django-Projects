@@ -1,0 +1,15 @@
+{% load static %}
+
+<nav class="navbar">
+    <div class="logo">
+        <a href="{% url 'home' %}">
+            <img src="{% static 'images/resume-and-cv.png' %}" alt="Logo" class="logo-image">
+        </a>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="{% url 'home' %}">Home</a></li>
+        <li><a href="{% url 'about' %}">About</a></li>           
+        <li><a href="{% url 'contact' %}">Contact</a></li>
+    </ul>
+</nav>

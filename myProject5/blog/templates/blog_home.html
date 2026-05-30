@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Blog Home{% endblock %}
+
+{% block content %}
+<h1>Welcome to the Blog Home Page</h1>
+{% regroup students by class as grouped_student%}
+<ul>
+    {% for group in grouped_student %}
+    <li>{{ group.grouper }}
+    <ul>
+        {% for student in group.list %}
+        <li>{{ student.name }}</li>
+        {% endfor %}
+    </ul>
+    </li>
+    {% endfor %}
+
+</ul>
+<h2>Progress : {% widthratio 50 100 100 %}%</h2>
+{% endblock %}

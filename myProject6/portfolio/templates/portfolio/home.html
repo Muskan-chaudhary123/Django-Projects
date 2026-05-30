@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="home-container">
+    <div class="home-write">
+        <h1>Launch Your Career as a Web Developer</h1>
+        <h3>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque voluptas debitis ipsum voluptatum ut dignissimos quidem voluptate ullam, minus porro?</h3>
+    </div>
+
+    <div class="home-image">
+        <img src="{% static 'images/logo.webp' %}" alt="Portfolio Image">
+    </div>
+</div>
+
+<h1 style="text-align: center; margin-bottom: 30px;">Explore My Projects</h1>
+<div class="home-project">
+
+    <div class="project-card">
+        <img src="{% static 'images/Project-1.jpg' %}" alt="Project 1 Image">
+        <h2>Project 1</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="{% static 'images/Project (2).jpg' %}" alt="Project 2 Image">
+        <h2>Project 2</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="{% static 'images/project3.avif' %}" alt="Project 3 Image">
+        <h2>Project 3</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="{% static 'images/project4.png' %}" alt="Project 4 Image">
+        <h2>Project 4</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+    </div>
+
+</div>
+{% endblock %}
