@@ -124,4 +124,4 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = 'chaudharymuskan713@gmail.com'
-EMAIL_HOST_PASSWORD = 'gfcy zznd amoe qtwq'  
+EMAIL_HOST_PASSWORD = 'your_app_password_here'  # Use an app password for Gmail
