@@ -18,7 +18,7 @@ def send_test_email(request):
     subject = 'Hello from Django'
     message = render_to_string('email_template.html', {'name': 'Muskan Chaudhary' , 'cource' : 'Django'})
     from_email = settings.EMAIL_HOST_USER        
-    recipient_list = ['meenakshichaudary028@gmail.com' , 'chaudhrykhushi13@gmail.com']
+    recipient_list = ['']
     email = EmailMessage(subject, message, from_email, recipient_list)
     email.content_subtype = 'html'  # Set the content type to HTML
     email.send()

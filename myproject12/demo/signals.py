@@ -10,7 +10,7 @@ def send_welcome_email(sender, instance, created, **kwargs):
         
         subject = "Welcome to MyProject12!"
         message = f"Hi {instance.username},\n\nThank you for registering at MyProject12. We're excited to have you on board!"
-        from_email = "chaudharymuskan713@google.com"
+        from_email = "chaudh@google.com"
         recipient_list = [instance.email]
         send_mail(subject, message, from_email, recipient_list,fail_silently=False)
         print(f"Welcome email sent successfully")
